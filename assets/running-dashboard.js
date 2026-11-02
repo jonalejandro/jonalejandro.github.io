@@ -37,6 +37,7 @@ const RUNS = [
   {"date": "2026-10-24", "pace": 819, "included": true, "status": "Included · 3 laps · profile v1.0.0", "note": "3 qualifying automatic laps; first lap, warmup, strides, recoveries and short laps excluded. Unchanged Grade + Climate v1.1.0 constants; documented 50-metre profile processing v1.0.0; sWBGT 23.6°C. Profile preprocessing is newly specified, not verified identical to historical processing."},
   {"date": "2026-10-25", "pace": 773, "included": true, "status": "Included · 3 laps · profile v1.0.0", "note": "3 qualifying automatic laps; first lap, warmup, strides, recoveries and short laps excluded. Unchanged Grade + Climate v1.1.0 constants; documented 50-metre profile processing v1.0.0; sWBGT 23.2°C. Profile preprocessing is newly specified, not verified identical to historical processing."},
   { date: "2026-10-27", pace: null, included: false, status: "High-intensity interval session", note: "High-intensity interval session; excluded under the existing session rules. Hard intervals lasted four minutes at 167–174 bpm; recovery and cooldown segments are not qualifying steady aerobic observations. Grade + Climate 145-bpm pace, decoupling and efficiency gain are not calculated for this session." },
+  {"date": "2026-11-01", "pace": 698, "included": true, "status": "Included · 1 lap · profile v1.0.0", "note": "One qualifying automatic lap (12.5 minutes, 146 bpm); first lap and short final lap excluded. Unchanged Grade + Climate v1.1.0 constants; documented 50-metre profile processing v1.0.0; sWBGT 25.0°C from run-window observations. Historical preprocessing was unspecified and is not verified identical. One-lap observation; no decoupling."},
 ];
 
 const DECOUPLING_BY_DATE = {
@@ -62,7 +63,6 @@ const DECOUPLING_BY_DATE = {
 const EFFICIENCY_BASELINE_DATES = ["2026-08-06", "2026-08-10", "2026-08-15", "2026-08-27"];
 const METRES_PER_MILE = 1609.344;
 const WEEKS = [
-  { label: "Aug 31", miles: 12.8, runs: 4 },
   { label: "Sep 7", miles: 8.0, runs: 3 },
   { label: "Sep 14", miles: 16.6, runs: 5 },
   { label: "Sep 21", miles: 17.8, runs: 4 },
@@ -70,7 +70,7 @@ const WEEKS = [
   { label: "Oct 5", miles: 9.0, runs: 3 },
   { label: "Oct 12", miles: 0.0, runs: 0 },
   { label: "Oct 19", miles: 10.042694414618625, runs: 3 },
-  { label: "Oct 26", miles: 3.779919022906227, runs: 1, current: true },
+  { label: "Oct 26", miles: 6.209138630398472, runs: 2 },
 ];
 
 const $ = (selector) => document.querySelector(selector);
