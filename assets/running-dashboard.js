@@ -63,7 +63,6 @@ const DECOUPLING_BY_DATE = {
 const EFFICIENCY_BASELINE_DATES = ["2026-08-06", "2026-08-10", "2026-08-15", "2026-08-27"];
 const METRES_PER_MILE = 1609.344;
 const WEEKS = [
-  { label: "Sep 7", miles: 8.0, runs: 3 },
   { label: "Sep 14", miles: 16.6, runs: 5 },
   { label: "Sep 21", miles: 17.8, runs: 4 },
   { label: "Sep 28", miles: 4.3, runs: 1 },
@@ -71,6 +70,7 @@ const WEEKS = [
   { label: "Oct 12", miles: 0.0, runs: 0 },
   { label: "Oct 19", miles: 10.042694414618625, runs: 3 },
   { label: "Oct 26", miles: 6.209138630398472, runs: 2 },
+  { label: "Nov 2", miles: 0.0, runs: 0 },
 ];
 
 const $ = (selector) => document.querySelector(selector);
