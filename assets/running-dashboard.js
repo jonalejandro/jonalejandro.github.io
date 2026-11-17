@@ -38,9 +38,11 @@ const RUNS = [
   {"date": "2026-10-25", "pace": 773, "included": true, "status": "Included · 3 laps · profile v1.0.0", "note": "3 qualifying automatic laps; first lap, warmup, strides, recoveries and short laps excluded. Unchanged Grade + Climate v1.1.0 constants; documented 50-metre profile processing v1.0.0; sWBGT 23.2°C. Profile preprocessing is newly specified, not verified identical to historical processing."},
   { date: "2026-10-27", pace: null, included: false, status: "High-intensity interval session", note: "High-intensity interval session; excluded under the existing session rules. Hard intervals lasted four minutes at 167–174 bpm; recovery and cooldown segments are not qualifying steady aerobic observations. Grade + Climate 145-bpm pace, decoupling and efficiency gain are not calculated for this session." },
   {"date": "2026-11-01", "pace": 698, "included": true, "status": "Included · 1 lap · profile v1.0.0", "note": "One qualifying automatic lap (12.5 minutes, 146 bpm); first lap and short final lap excluded. Unchanged Grade + Climate v1.1.0 constants; documented 50-metre profile processing v1.0.0; sWBGT 25.0°C from run-window observations. Historical preprocessing was unspecified and is not verified identical. One-lap observation; no decoupling."},
+  {"date": "2026-11-16", "pace": 733, "included": true, "status": "Included · 2 laps · profile v1.0.0", "note": "Two qualifying automatic laps (24.7 minutes, 146–148 bpm); first automatic lap, workout warmup and short final lap excluded. Unchanged Grade + Climate v1.1.0 constants; documented 50-metre profile processing v1.0.0; sWBGT 13.5°C from run-window observations. Historical preprocessing was unspecified and is not verified identical."},
 ];
 
 const DECOUPLING_BY_DATE = {
+  "2026-11-16": {"value": 2.7, "laps": 2, "minutes": 24.7},
   "2026-10-25": {"value": 1.5, "laps": 3, "minutes": 41.3},
   "2026-10-24": {"value": 6.98, "laps": 3, "minutes": 40.0},
   "2026-10-21": {"value": 3.85, "laps": 2, "minutes": 25.4},

@@ -164,6 +164,39 @@
         "50": 697.7338307032386,
         "100": 698.2570454220104
       }
+    },
+    {
+      "date": "2026-11-16",
+      "weather": {
+        "temperature_c": 12.095072631365818,
+        "dewpoint_c": 1.8392749712575334,
+        "swbgt_c": 13.537386297373073,
+        "rh_pct": 49.60411434705751,
+        "wind_knots": 0.19695719212994428,
+        "wind_direction_degrees": 3.282619868832404,
+        "solar_context": "Nighttime; solar load not measured; simplified WBGT only"
+      },
+      "laps": [
+        {
+          "duration_s": 738.55,
+          "pace_s_per_km": 458.92,
+          "avg_hr_bpm": 146,
+          "profile_cost_ratio": 1.0009538441291597
+        },
+        {
+          "duration_s": 744.53,
+          "pace_s_per_km": 462.64,
+          "avg_hr_bpm": 148,
+          "profile_cost_ratio": 0.9951918992105805
+        }
+      ],
+      "pace_sec_per_mile": 732.9164760390798,
+      "decoupling_pct": 2.6970976585399766,
+      "sensitivity_paces": {
+        "25": 731.4396937044254,
+        "50": 732.9164760390798,
+        "100": 733.4429330972779
+      }
     }
   ]
 }
